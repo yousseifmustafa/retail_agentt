@@ -1,0 +1,80 @@
+{
+  "generated_at": "2025-11-27T16:25:09.548076",
+  "baseline": {
+    "predictions": [
+      {
+        "question": "Per the KPI definition of gross margin, who was the top customer by gross margin in 1997? Assume CostOfGoods is 70% of UnitPrice.",
+        "expected": "hybrid",
+        "predicted": "hybrid",
+        "correct": true
+      },
+      {
+        "question": "Which categories are explicitly listed in the Catalog Snapshot document?",
+        "expected": "rag",
+        "predicted": "hybrid",
+        "correct": false
+      },
+      {
+        "question": "What is the total value of all discounts given across all order details?",
+        "expected": "sql",
+        "predicted": "sql",
+        "correct": true
+      },
+      {
+        "question": "Top 3 products by total revenue all-time. Revenue uses Order Details: SUM(UnitPrice*Quantity*(1-Discount)).",
+        "expected": "sql",
+        "predicted": "sql",
+        "correct": true
+      },
+      {
+        "question": "Which product from the 'Grains/Cereals' category generated the lowest revenue last year?",
+        "expected": "hybrid",
+        "predicted": "hybrid",
+        "correct": true
+      }
+    ],
+    "accuracy": 80.0,
+    "correct": 4,
+    "total": 5
+  },
+  "optimized": {
+    "predictions": [
+      {
+        "question": "Per the KPI definition of gross margin, who was the top customer by gross margin in 1997? Assume CostOfGoods is 70% of UnitPrice.",
+        "expected": "hybrid",
+        "predicted": "hybrid",
+        "correct": true
+      },
+      {
+        "question": "Which categories are explicitly listed in the Catalog Snapshot document?",
+        "expected": "rag",
+        "predicted": "rag",
+        "correct": true
+      },
+      {
+        "question": "What is the total value of all discounts given across all order details?",
+        "expected": "sql",
+        "predicted": "sql",
+        "correct": true
+      },
+      {
+        "question": "Top 3 products by total revenue all-time. Revenue uses Order Details: SUM(UnitPrice*Quantity*(1-Discount)).",
+        "expected": "sql",
+        "predicted": "sql",
+        "correct": true
+      },
+      {
+        "question": "Which product from the 'Grains/Cereals' category generated the lowest revenue last year?",
+        "expected": "hybrid",
+        "predicted": "hybrid",
+        "correct": true
+      }
+    ],
+    "accuracy": 100.0,
+    "correct": 5,
+    "total": 5
+  },
+  "improvement": 20.0,
+  "few_shot_examples_file": "data/router_fewshot_examples.jsonl",
+  "compiled_object_path": null
+}

@@ -1,0 +1,10 @@
+{"question": "What is the return window for Seafood?", "classification": "rag"}
+{"question": "Find orders shipped to France and the total freight cost.", "classification": "sql"}
+{"question": "Show employees hired after 1993.", "classification": "sql"}
+{"question": "Which customers are located in Berlin?", "classification": "sql"}
+{"question": "What is the focus noted for the 'Winter Classics 1997' campaign?", "classification": "rag"}
+{"question": "List all products categorized as 'Perishables' that are currently low on stock (UnitsInStock < ReorderLevel).", "classification": "hybrid"}
+{"question": "What is the total number of distinct countries we ship products to?", "classification": "sql"}
+{"question": "Find the Average Order Value for 1997 without using any document definitions.", "classification": "sql"}
+{"question": "What is the precise formula for calculating the Gross Margin?", "classification": "rag"}
+{"question": "Total revenue from the 'Beverages' category during 'Summer Beverages 1997' dates. Return a float.", "classification": "hybrid"}
